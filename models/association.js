@@ -168,8 +168,8 @@ User.hasMany(userprivilege, { foreignKey: 'user_id' });
 userprivilege.belongsTo(User, { foreignKey: 'user_id' });
 
 //submodules
-modules.hasMany(submodules, { foreignKey: 'modules_id' });
-submodules.belongsTo(modules, { foreignKey: 'modules_id'});
+modules.hasMany(submodules, { foreignKey: 'module_id' });
+submodules.belongsTo(modules, { foreignKey: 'module_id'});
 
 //email user
 User.hasOne(emailuser, { foreignKey: 'user_id' });

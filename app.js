@@ -32,15 +32,15 @@ require('./models/comments');
 require('./models/allocatemodules');
 require('./models/association');
 
-// const designationRoutes = require('./routes/designationroutes');
-// app.use(express.json());
+const designationRoutes = require('./routes/designationroutes');
+app.use(express.json());
 
-// app.use('/api/designations', designationRoutes);
+app.use('/api/designations', designationRoutes);
   
 
 
 // this function will run when start  in root path
-//function that handles the request & response 
+// function that handles the request & response 
 app.get('/', async (req, res) => {
   try {
     await sequelize.authenticate();
